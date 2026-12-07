@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore New York City short-stay listings, neighborhood prices, and comparable nightly rates.">
+<title>NYC Airbnb Market Explorer</title>
+<link rel="stylesheet" href="style.css?v=violet">
+<link rel="stylesheet" href="violet.css?v=project-example">
+<link rel="stylesheet" href="motion.css?v=camera">
+<script src="motion.js?v=smooth" defer></script>
+<script src="controls.js?v=position" defer></script>
+<script src="deck.min.js" defer></script>
+<script src="building-scene.js?v=citywide-2" defer></script>
+<script src="map.js?v=camera" defer></script>
+<script src="app.js?v=camera" defer></script>
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"></div>
+<header class="top"><a class="brand" href="#overview"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20v-8h4v8m1 0V4h5v16m1 0v-9h4v9M12 7h1m-1 4h1m-1 4h1"/></svg></span> NYC Market Explorer</a><nav aria-label="Main navigation">
+<a href="#overview"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v4h-7z M3 14h7v7H3z M14 11h7v10h-7z"/></svg><span>Overview</span></a>
+<a href="#map"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15"/></svg><span>3D Map</span></a>
+<a href="#compare"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M3 3v18h18 M7 16l4-5 4 2 5-7"/></svg><span>Pricing</span></a>
+<a href="#estimate"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M5 2h14v20H5z M8 6h8 M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"/></svg><span>Estimator</span></a>
+<a href="#project"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z M15 3v5h4 M9 12h7 M9 16h7"/></svg><span>Project Overview</span></a>
+<a href="#developer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/></svg><span>Developer</span></a>
+</nav></header>
+<main>
+<div id="content"><p role="status">Loading the market snapshot…</p></div>
+<footer>Data by <a href="https://insideairbnb.com/get-the-data/">Inside Airbnb</a> · Advertised nightly rates in USD</footer>
+</main>
+</body>
+</html>
