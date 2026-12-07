@@ -1,0 +1,5 @@
+.git
+.vercel
+data/
+__pycache__/
+dist/midtown-buildings.geojson

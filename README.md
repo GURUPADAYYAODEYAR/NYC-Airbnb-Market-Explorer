@@ -4,6 +4,8 @@ An interactive market dashboard for comparing **advertised nightly prices** acro
 
 [Quick start](#quick-start) · [Interactive walkthrough](#interactive-walkthrough) · [Worked example](#worked-example-astoria-vs-williamsburg) · [Data and pipeline](#data-and-pipeline) · [Estimator](#price-estimator) · [Project structure](#project-structure)
 
+[**Open the live dashboard**](https://nyc-airbnb-market-explorer-black.vercel.app/) · [Explore the 3D map](https://nyc-airbnb-market-explorer-black.vercel.app/#map)
+
 ## Quick start
 
 Install Python 3 and run these commands from a terminal. The prepared datasets are included, so the app opens without a build or package installation.
@@ -20,12 +22,12 @@ Open [the local dashboard](http://127.0.0.1:8765/). The map needs internet acces
 
 | Page | Try this | What changes |
 | --- | --- | --- |
-| [Overview](http://127.0.0.1:8765/#overview) | Choose **Queens** and **Entire home/apt**. Click a Borough Scorecard column header twice. | The summary and charts update to the selected slice. The scorecard switches sort direction. Price-data coverage describes the full snapshot. |
-| [3D Map](http://127.0.0.1:8765/#map) | Jump to **Midtown Manhattan** or search for **Astoria**. Try **Top**, **Side**, **3D**, the rotation arrows, and **360° orbit**. | The camera changes angle around your current view. Press Escape to stop the orbit. Zoom in to see individual buildings, and use **Full screen** to expand the map. |
-| [Pricing](http://127.0.0.1:8765/#compare) | Compare Astoria and Williamsburg for the same room type. Change the assumed occupancy. | Compare the median and middle 50% of prices. The scenario multiplies the first neighborhood's median by 30 days and the selected occupancy. |
-| [Estimator](http://127.0.0.1:8765/#estimate) | Select Astoria, Entire home/apt, and two guests. Change the guest capacity. | Compare the estimate with the local median, the comparable count, and the spread of asking prices. |
-| [Project Overview](http://127.0.0.1:8765/#project) | Change guest capacity in the worked example. | Both neighborhoods update together. Small samples are flagged. |
-| [Developer](http://127.0.0.1:8765/#developer) | Select a contact icon. | Open the corresponding email, LinkedIn, or GitHub destination. |
+| [Overview](https://nyc-airbnb-market-explorer-black.vercel.app/#overview) | Choose **Queens** and **Entire home/apt**. Click a Borough Scorecard column header twice. | The summary and charts update to the selected slice. The scorecard switches sort direction. Price-data coverage describes the full snapshot. |
+| [3D Map](https://nyc-airbnb-market-explorer-black.vercel.app/#map) | Jump to **Midtown Manhattan** or search for **Astoria**. Try **Top**, **Side**, **3D**, the rotation arrows, and **360° orbit**. | The camera changes angle around your current view. Press Escape to stop the orbit. Zoom in to see individual buildings, and use **Full screen** to expand the map. |
+| [Pricing](https://nyc-airbnb-market-explorer-black.vercel.app/#compare) | Compare Astoria and Williamsburg for the same room type. Change the assumed occupancy. | Compare the median and middle 50% of prices. The scenario multiplies the first neighborhood's median by 30 days and the selected occupancy. |
+| [Estimator](https://nyc-airbnb-market-explorer-black.vercel.app/#estimate) | Select Astoria, Entire home/apt, and two guests. Change the guest capacity. | Compare the estimate with the local median, the comparable count, and the spread of asking prices. |
+| [Project Overview](https://nyc-airbnb-market-explorer-black.vercel.app/#project) | Change guest capacity in the worked example. | Both neighborhoods update together. Small samples are flagged. |
+| [Developer](https://nyc-airbnb-market-explorer-black.vercel.app/#developer) | Select a contact icon. | Open the corresponding email, LinkedIn, or GitHub destination. |
 
 ### Map layers and controls
 
@@ -90,6 +92,10 @@ The pipeline assigns hosts deterministically to training or testing, keeping eve
 | `dist/map.js`, `dist/building-scene.js` | Map layers, vector building tiles, listing pins, and camera controls |
 | `dist/controls.js`, `dist/motion.js` | Dropdowns, keyboard controls, and animation |
 | `dist/market.json`, `dist/history.json`, `dist/neighborhoods.json` | Prepared browser datasets |
+
+## Vercel deployment
+
+Vercel serves the static files from `dist/` using `vercel.json`. From a linked checkout, run `npx vercel deploy --prod` to publish an update. The app uses bundled datasets and requires no production environment variables.
 
 ## Data sources and credits
 
