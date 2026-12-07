@@ -1,10 +1,15 @@
 # NYC Airbnb Market Explorer
 
+> [!TIP]
+> **Live dashboard**
+>
+> <https://nyc-airbnb-market-explorer-black.vercel.app/>
+>
+> [Explore the 3D map](https://nyc-airbnb-market-explorer-black.vercel.app/#map)
+
 An interactive market dashboard for comparing **advertised nightly prices** across New York City. It helps a prospective host answer a practical question: *What are similar listings asking, and how much evidence supports that benchmark?*
 
 [Quick start](#quick-start) · [Interactive walkthrough](#interactive-walkthrough) · [Worked example](#worked-example-astoria-vs-williamsburg) · [Data and pipeline](#data-and-pipeline) · [Estimator](#price-estimator) · [Project structure](#project-structure)
-
-[**Open the live dashboard**](https://nyc-airbnb-market-explorer-black.vercel.app/) · [Explore the 3D map](https://nyc-airbnb-market-explorer-black.vercel.app/#map)
 
 ## Quick start
 
